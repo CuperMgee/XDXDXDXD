@@ -1,0 +1,1 @@
+для интро надо скачать: pip install opencv-python
